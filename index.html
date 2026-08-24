@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velmurugan G | Java Full Stack Developer</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+            },
+            dark: {
+              900: '#07090e',
+              800: '#0f141c',
+              700: '#18202c',
+              600: '#243042',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-dark-900 text-slate-200 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+  <!-- ================= FIXED NAVIGATION BAR ================= -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-dark-900/85 backdrop-blur-md border-b border-dark-700/60">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#home" class="text-xl font-bold tracking-tight text-white">
+        Velmurugan G
+      </a>
+
+      <!-- Navigation Tabs -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-400">
+        <a href="#home" class="hover:text-white transition-colors">Home</a>
+        <a href="#about" class="hover:text-white transition-colors">About</a>
+        <a href="#capabilities-skills" class="hover:text-white transition-colors">Skills</a>
+        <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+        <a href="#credentials" class="hover:text-white transition-colors">Credentials</a>
+        <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <a href="mailto:velan777g@gmail.com" class="px-5 py-2.5 rounded-lg text-sm font-semibold bg-brand-600 hover:bg-brand-500 text-white transition-all shadow-lg shadow-brand-500/20">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <!-- ================= 1. HOME SECTION ================= -->
+    <section id="home" class="min-h-[90vh] flex items-center justify-center px-6 border-b border-dark-700/40 relative overflow-hidden">
+      <!-- Ambient Glow Background -->
+      <div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-6xl mx-auto py-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+        <!-- Intro (Left Column) -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight mb-3">
+            Hi, I'm <span class="text-brand-400">Velmurugan G</span>
+          </h2>
+
+          <h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-200 tracking-tight leading-snug mb-6">
+            Java Full Stack Developer / Software Developer
+          </h1>
+
+          <p class="text-base text-slate-400 mb-8 leading-relaxed font-normal max-w-2xl">
+            An Information Technology professional specializing in high-throughput Java backend architectures, robust relational database systems, and seamless full-stack web solutions.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 mb-8">
+            <a href="mailto:velan777g@gmail.com" class="px-6 py-3 rounded-lg text-sm font-semibold bg-brand-600 hover:bg-brand-500 text-white transition-all flex items-center gap-2 shadow-lg shadow-brand-500/20">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              Contact Me
+            </a>
+            <a href="#about" class="px-6 py-3 rounded-lg text-sm font-semibold border border-dark-600 bg-dark-800 hover:bg-dark-700 text-slate-200 transition-all flex items-center gap-2">
+              <i data-lucide="user" class="w-4 h-4"></i>
+              About Me
+            </a>
+            <a href="docs/Velmurugan_G_resume_IT_2026.pdf" download="Velmurugan_G_Resume.pdf" class="px-6 py-3 rounded-lg text-sm font-semibold border border-brand-500/40 bg-brand-500/10 hover:bg-brand-500/20 text-brand-400 transition-all flex items-center gap-2">
+              <i data-lucide="download" class="w-4 h-4"></i>
+              Download Resume
+            </a>
+          </div>
+
+          <!-- Availability Pill -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-dark-600 bg-dark-800/80 text-slate-300 text-xs font-mono">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Available for High-Impact Engineering Roles &amp; Technical Consulting
+          </div>
+        </div>
+
+        <!-- Profile Photo (Right Column) -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div class="relative">
+            <div class="absolute -inset-2 bg-gradient-to-r from-brand-600 to-brand-400 rounded-full blur-lg opacity-40"></div>
+            <div class="relative w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 rounded-full overflow-hidden bg-dark-800 border-4 border-dark-600 shadow-2xl flex items-center justify-center">
+              <img 
+                src="images/profile.jpeg" 
+                alt="Velmurugan G" 
+                class="w-full h-full object-cover object-top"
+                onerror="this.onerror=null; this.src='images/profile.jpg';"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. ABOUT SECTION ================= -->
+    <section id="about" class="py-24 px-6 border-b border-dark-700/40 bg-dark-900/30">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-12">
+          <p class="text-xs font-mono uppercase tracking-widest text-brand-400 mb-2">Background &amp; Profile</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">About Me</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-7 space-y-5 text-slate-300 leading-relaxed text-sm sm:text-base">
+            <p>
+              I am a <strong class="text-white">Software Developer</strong> with a Bachelor's degree in Information Technology from <strong class="text-white">Mahendra Engineering College</strong>. My technical core is built around Java full-stack engineering, scalable backend architecture, and relational database systems.
+            </p>
+            <p>
+              Through hands-on engineering and backend internship experience, I have developed enterprise-grade web applications utilizing Spring Boot, Hibernate ORM, and PostgreSQL. Additionally, I work with computer vision and machine learning pipelines to integrate intelligent, real-time automated processing into modern web systems.
+            </p>
+            <p>
+              My focus is on engineering secure, scalable, and maintainable software architectures with high transactional integrity while continuously advancing my system design and problem-solving capabilities.
+            </p>
+
+            <div class="pt-3 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-mono text-slate-400">
+              <div class="p-3 bg-dark-800 rounded-lg border border-dark-700 flex items-center gap-2">
+                <i data-lucide="map-pin" class="w-4 h-4 text-brand-400"></i> Tiruvannamalai, India
+              </div>
+              <div class="p-3 bg-dark-800 rounded-lg border border-dark-700 flex items-center gap-2">
+                <i data-lucide="languages" class="w-4 h-4 text-brand-400"></i> English, Tamil
+              </div>
+              <!-- <a href="docs/patent.pdf" target="_blank" class="p-3 bg-dark-800 hover:bg-dark-700 rounded-lg border border-amber-500/30 hover:border-amber-500/60 transition-all flex items-center gap-2 text-amber-300 group">
+                <i data-lucide="award" class="w-4 h-4 text-amber-400"></i>
+                <span>Published Patent</span>
+                <i data-lucide="external-link" class="w-3 h-3 text-amber-400 ml-auto opacity-70 group-hover:opacity-100"></i>
+              </a> -->
+            </div>
+          </div>
+
+          <!-- Highlight Metric Cards -->
+          <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+            <div class="p-5 rounded-xl bg-dark-800 border border-dark-700">
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-400 font-mono">8.67</div>
+              <p class="text-white text-xs font-bold mt-1">B.Tech CGPA</p>
+              <p class="text-slate-400 text-[11px] mt-0.5">Mahendra Engg. College</p>
+            </div>
+            <div class="p-5 rounded-xl bg-dark-800 border border-dark-700">
+              <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-mono">1</div>
+              <p class="text-white text-xs font-bold mt-1">Indian Patent</p>
+              <p class="text-slate-400 text-[11px] mt-0.5">IN202641022250 A1</p>
+            </div>
+            <div class="p-5 rounded-xl bg-dark-800 border border-dark-700">
+              <div class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-mono">1st</div>
+              <p class="text-white text-xs font-bold mt-1">Project Expo '26</p>
+              <p class="text-slate-400 text-[11px] mt-0.5">Best Innovation Award</p>
+            </div>
+            <div class="p-5 rounded-xl bg-dark-800 border border-dark-700">
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-400 font-mono">Full-Stack</div>
+              <p class="text-white text-xs font-bold mt-1">Java &amp; Python</p>
+              <p class="text-slate-400 text-[11px] mt-0.5">Spring Boot &amp; FastAPI</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. COMBINED: SKILLS (TOP) & CAPABILITIES (BOTTOM) ================= -->
+    <section id="capabilities-skills" class="py-24 px-6 border-b border-dark-700/40">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-14">
+          <p class="text-xs font-mono uppercase tracking-widest text-brand-400 mb-2">Technical Proficiency</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Skills &amp; Core Capabilities</h2>
+        </div>
+
+        <!-- 1. Technical Skills Matrix (TOP) -->
+        <div class="mb-16">
+          <h3 class="text-lg font-bold text-white mb-6 flex items-center gap-2">
+            <i data-lucide="code-2" class="w-5 h-5 text-brand-400"></i> Technical Skills Matrix
+          </h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="p-6 rounded-xl bg-dark-800 border border-dark-700">
+              <h4 class="text-sm font-mono text-brand-400 uppercase tracking-wider mb-4">Core Languages</h4>
+              <ul class="space-y-2.5 text-slate-300 text-sm font-medium">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> Java</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> Python</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> JavaScript</li>
+              </ul>
+            </div>
+
+            <div class="p-6 rounded-xl bg-dark-800 border border-dark-700">
+              <h4 class="text-sm font-mono text-brand-400 uppercase tracking-wider mb-4">Java &amp; Backend</h4>
+              <ul class="space-y-2.5 text-slate-300 text-sm font-medium">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> Spring / Spring Boot</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> JDBC &amp; Hibernate</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> RESTful APIs &amp; FastAPI</li>
+              </ul>
+            </div>
+
+            <div class="p-6 rounded-xl bg-dark-800 border border-dark-700">
+              <h4 class="text-sm font-mono text-brand-400 uppercase tracking-wider mb-4">Databases &amp; Web</h4>
+              <ul class="space-y-2.5 text-slate-300 text-sm font-medium">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> PostgreSQL</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> SQL (Relational Design)</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> HTML5 &amp; CSS3</li>
+              </ul>
+            </div>
+
+            <div class="p-6 rounded-xl bg-dark-800 border border-dark-700">
+              <h4 class="text-sm font-mono text-brand-400 uppercase tracking-wider mb-4">Development Tools</h4>
+              <ul class="space-y-2.5 text-slate-300 text-sm font-medium">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> IntelliJ IDEA</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> Postman</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> VS Code &amp; Git</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Capability Architecture Cards (BOTTOM) -->
+        <div>
+          <h3 class="text-lg font-bold text-white mb-6 flex items-center gap-2">
+            <i data-lucide="layers" class="w-5 h-5 text-brand-400"></i> Core Engineering Capabilities
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="p-8 rounded-xl bg-dark-800/60 border border-dark-700/80 hover:border-brand-500/50 transition-all">
+              <div class="w-12 h-12 rounded-lg bg-brand-500/10 text-brand-400 flex items-center justify-center mb-6">
+                <i data-lucide="server" class="w-6 h-6"></i>
+              </div>
+              <h4 class="text-xl font-bold text-white mb-3">Backend &amp; API Architecture</h4>
+              <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                Designing scalable enterprise backends with Spring Boot, Hibernate ORM, and decoupled RESTful APIs built for high concurrency.
+              </p>
+              <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-300">
+                <span class="px-2.5 py-1 rounded bg-dark-700">Java</span>
+                <span class="px-2.5 py-1 rounded bg-dark-700">Spring Boot</span>
+                <span class="px-2.5 py-1 rounded bg-dark-700">Hibernate</span>
+              </div>
+            </div>
+
+            <div class="p-8 rounded-xl bg-dark-800/60 border border-dark-700/80 hover:border-brand-500/50 transition-all">
+              <div class="w-12 h-12 rounded-lg bg-brand-500/10 text-brand-400 flex items-center justify-center mb-6">
+                <i data-lucide="database" class="w-6 h-6"></i>
+              </div>
+              <h4 class="text-xl font-bold text-white mb-3">Database Engineering</h4>
+              <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                Architecting normalized relational schemas, optimizing query execution plans, and managing data integrity with PostgreSQL and JDBC.
+              </p>
+              <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-300">
+                <span class="px-2.5 py-1 rounded bg-dark-700">PostgreSQL</span>
+                <span class="px-2.5 py-1 rounded bg-dark-700">SQL</span>
+                <span class="px-2.5 py-1 rounded bg-dark-700">JDBC</span>
+              </div>
+            </div>
+
+            <div class="p-8 rounded-xl bg-dark-800/60 border border-dark-700/80 hover:border-brand-500/50 transition-all">
+              <div class="w-12 h-12 rounded-lg bg-brand-500/10 text-brand-400 flex items-center justify-center mb-6">
+                <i data-lucide="cpu" class="w-6 h-6"></i>
+              </div>
+              <h4 class="text-xl font-bold text-white mb-3">Intelligent Systems Integration</h4>
+              <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                Integrating real-time computer vision inference models, video pipelines, and automated alert engines into scalable web backends.
+              </p>
+              <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-300">
+                <span class="px-2.5 py-1 rounded bg-dark-700">FastAPI</span>
+                <span class="px-2.5 py-1 rounded bg-dark-700">YOLOv8</span>
+                <span class="px-2.5 py-1 rounded bg-dark-700">Python</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. FEATURED ENGINEERING PROJECTS ================= -->
+    <section id="projects" class="py-24 px-6 border-b border-dark-700/40">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-14">
+          <p class="text-xs font-mono uppercase tracking-widest text-brand-400 mb-2">Technical Case Studies</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Featured Engineering Projects</h2>
+        </div>
+
+        <div class="space-y-8">
+          <!-- 1. Internship Course Registration System -->
+          <div class="p-8 rounded-2xl bg-dark-800/80 border border-dark-700 hover:border-dark-600 transition-all">
+            <div class="flex flex-col lg:flex-row justify-between lg:items-center gap-4 mb-4">
+              <div>
+                <span class="inline-block px-2.5 py-1 text-xs font-mono rounded bg-brand-500/10 text-brand-400 border border-brand-500/20 mb-2">Enterprise Web Application</span>
+                <h3 class="text-2xl font-bold text-white">Internship Course Registration System</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">Java</span>
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">Spring Boot</span>
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">PostgreSQL</span>
+              </div>
+            </div>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Full-stack Java web application designed to manage internship enrollments, course catalogs, and administrative workflows. Integrates secure backend transaction handling, decoupled REST APIs, and database consistency.
+            </p>
+            <div class="flex items-center gap-4 text-xs font-mono text-slate-400">
+              <span class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i> Role-Based Access</span>
+              <span class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i> Maintain Courses</span>
+            </div>
+          </div>
+
+          <!-- 2. Criminal Identification and Detection Using Face Recognition (With View Project Details & Patent Links) -->
+          <div class="p-8 rounded-2xl bg-dark-800/80 border border-amber-500/30 hover:border-amber-500/60 transition-all shadow-xl">
+            <div class="flex flex-col lg:flex-row justify-between lg:items-center gap-4 mb-4">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="inline-block px-2.5 py-1 text-xs font-mono rounded bg-amber-500/10 text-amber-400 border border-amber-500/20">Patented Architecture (IN202641022250 A1)</span>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Criminal Identification and Detection Using Face Recognition on Surveillance CCTV</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">Python</span>
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">Computer Vision</span>
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">Machine Learning</span>
+              </div>
+            </div>
+
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Architected a computer vision surveillance framework that identifies target individuals across live CCTV streams. Extracts facial vector embeddings and matches them against suspect databases with rapid inference and precision classification.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-dark-700">
+              <div class="flex flex-wrap items-center gap-4 text-xs font-mono text-slate-400">
+                <span class="flex items-center gap-1.5"><i data-lucide="award" class="w-4 h-4 text-amber-400"></i> 1st Prize Project Expo 2026</span>
+                <span class="flex items-center gap-1.5"><i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i> Best Innovation Award</span>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="flex flex-wrap items-center gap-3">
+                <!-- <a 
+                  href="docs/patent.pdf" 
+                  target="_blank" 
+                  class="px-4 py-2.5 rounded-xl text-xs font-bold border border-amber-500/40 bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 transition-all flex items-center gap-2"
+                >
+                  <i data-lucide="file-text" class="w-4 h-4 text-amber-400"></i>
+                  Patent Document
+                </a> -->
+
+                <a 
+                  href="project-cctv.html" 
+                  class="px-5 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-500 hover:to-brand-400 text-white transition-all shadow-md flex items-center gap-2"
+                >
+                  View Project Details
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Fraud Prevention and Verification in Driving License -->
+          <div class="p-8 rounded-2xl bg-dark-800/80 border border-dark-700 hover:border-dark-600 transition-all">
+            <div class="flex flex-col lg:flex-row justify-between lg:items-center gap-4 mb-4">
+              <div>
+                <span class="inline-block px-2.5 py-1 text-xs font-mono rounded bg-brand-500/10 text-brand-400 border border-brand-500/20 mb-2">Machine Learning &amp; Verification</span>
+                <h3 class="text-2xl font-bold text-white">Fraud Prevention and Verification in Driving License</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">Python</span>
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">Machine Learning</span>
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">Face Recognition</span>
+              </div>
+            </div>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Developed a machine learning-based system to detect and prevent fraudulent driving licenses by analyzing face recognition and key features and patterns in document data. Implemented classification models to verify license authenticity with improved accuracy and efficiency.
+            </p>
+            <div class="flex items-center gap-4 text-xs font-mono text-slate-400">
+              <span class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i> Prevent Fradulant</span>
+              <span class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i> Authenticity Verification</span>
+            </div>
+          </div>
+
+          <!-- 4. GiriFlow TVM -->
+          <div class="p-8 rounded-2xl bg-dark-800/80 border border-dark-700 hover:border-dark-600 transition-all">
+            <div class="flex flex-col lg:flex-row justify-between lg:items-center gap-4 mb-4">
+              <div>
+                <span class="inline-block px-2.5 py-1 text-xs font-mono rounded bg-brand-500/10 text-brand-400 border border-brand-500/20 mb-2">Law Enforcement Deployment</span>
+                <h3 class="text-2xl font-bold text-white">GiriFlow TVM : Real-Time Crowd Intelligence &amp; Biometric Surveillance System</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">FastAPI</span>
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">PostgreSQL</span>
+                <span class="px-3 py-1 bg-dark-700 text-xs font-mono rounded text-slate-300">YOLOv8</span>
+              </div>
+            </div>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Engineered an AI-powered surveillance platform in collaboration with the Tiruvannamalai SP Office. Implemented real-time crowd density monitoring, facial recognition pipelines, and missing person tracking using hardware-accelerated computer vision and automated alerts.
+            </p>
+            <div class="flex items-center gap-4 text-xs font-mono text-slate-400">
+              <span class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i> Real-time Feed Processing</span>
+              <span class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i> Automated Alerting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. CREDENTIALS & RECOGNITION (Patent Document Integrated) ================= -->
+    <section id="credentials" class="py-24 px-6 border-b border-dark-700/40 bg-dark-900/40">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-14">
+          <p class="text-xs font-mono uppercase tracking-widest text-brand-400 mb-2">Validation</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Credentials &amp; Recognition</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Patent Box -->
+          <div class="p-8 rounded-2xl bg-dark-800 border border-amber-500/30 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-xs font-mono text-amber-400 uppercase tracking-wider">PUBLISHED INDIAN PATENT</span>
+                <span class="text-xs font-mono px-2.5 py-0.5 rounded bg-amber-500/10 text-amber-300 border border-amber-500/20">Official Grant</span>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-2">Criminal Identification and Detection Using Face Recognition on Surveillance CCTV</h3>
+              <p class="text-sm font-mono text-slate-400 mb-4">Publication No: IN202641022250 A1</p>
+              <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                Officially published patent documenting the end-to-end architecture for real-time video stream feature extraction and identity matching.
+              </p>
+            </div>
+
+            <!-- Patent Document Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-dark-700">
+              <a 
+                href="docs/patent.pdf" 
+                target="_blank" 
+                class="px-4 py-2.5 rounded-lg text-xs font-semibold bg-amber-500/15 border border-amber-500/40 hover:bg-amber-500/25 text-amber-300 transition-all flex items-center gap-2"
+              >
+                <i data-lucide="eye" class="w-4 h-4 text-amber-400"></i>
+                View Patent PDF
+              </a>
+              <a 
+                href="docs/patent.pdf" 
+                download="Patent_IN202641022250_Velmurugan.pdf" 
+                class="px-4 py-2.5 rounded-lg text-xs font-semibold bg-dark-700 border border-dark-600 hover:bg-dark-600 text-slate-200 transition-all flex items-center gap-2"
+              >
+                <i data-lucide="download" class="w-4 h-4 text-slate-400"></i>
+                Download Document
+              </a>
+            </div>
+          </div>
+
+          <!-- Certifications & Awards Box -->
+          <div class="p-8 rounded-2xl bg-dark-800 border border-dark-700">
+            <div class="text-xs font-mono text-brand-400 mb-4 uppercase tracking-wider">AWARDS &amp; CERTIFICATIONS</div>
+            <ul class="space-y-4 text-sm">
+              <li class="flex items-start gap-3">
+                <i data-lucide="award" class="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5"></i>
+                <div>
+                  <span class="text-white font-medium">First Prize &amp; Best Innovation Award</span>
+                  <p class="text-slate-400 text-xs">Department Project Expo 2026</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="badge-check" class="w-5 h-5 text-brand-400 flex-shrink-0 mt-0.5"></i>
+                <div>
+                  <span class="text-white font-medium">Java Backend Development</span>
+                  <p class="text-slate-400 text-xs">HTGE Technologies Pvt. Ltd.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="badge-check" class="w-5 h-5 text-brand-400 flex-shrink-0 mt-0.5"></i>
+                <div>
+                  <span class="text-white font-medium">Ethical Hacking &amp; Social Network Analysis</span>
+                  <p class="text-slate-400 text-xs">NPTEL</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="badge-check" class="w-5 h-5 text-brand-400 flex-shrink-0 mt-0.5"></i>
+                <div>
+                  <span class="text-white font-medium">Python Programming</span>
+                  <p class="text-slate-400 text-xs">TNSDC (Naan Mudhalvan Scheme)</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. PROFESSIONAL EXPERIENCE & EDUCATION ================= -->
+    <section id="experience" class="py-24 px-6 border-b border-dark-700/40">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-14">
+          <p class="text-xs font-mono uppercase tracking-widest text-brand-400 mb-2">Track Record</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Experience &amp; Education</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Experience Column -->
+          <div class="space-y-6">
+            <h3 class="text-sm font-mono text-brand-400 uppercase tracking-wider">Work &amp; Internships</h3>
+
+            <div class="p-6 rounded-xl bg-dark-800 border border-dark-700">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-base font-bold text-white">Java Backend Developer (Intern)</h4>
+                <span class="text-xs font-mono text-slate-400">Jan 2026 - Apr 2026</span>
+              </div>
+              <p class="text-sm text-brand-400 mb-3">HTGE Technologies Pvt. Ltd.</p>
+              <p class="text-slate-300 text-xs leading-relaxed">
+                Focused on enterprise Java backend systems, Spring Framework integration, and relational database management.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-xl bg-dark-800 border border-dark-700">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-base font-bold text-white">Python Developer (Intern)</h4>
+                <span class="text-xs font-mono text-slate-400">Mar 2023 - Apr 2023</span>
+              </div>
+              <p class="text-sm text-brand-400 mb-3">TNSDC (Naan Mudhalvan Scheme)</p>
+              <p class="text-slate-300 text-xs leading-relaxed">
+                Hands-on training in Python programming, algorithm development, and basic data processing pipelines.
+              </p>
+            </div>
+          </div>
+
+          <!-- Education Column -->
+          <div class="space-y-6">
+            <h3 class="text-sm font-mono text-brand-400 uppercase tracking-wider">Education</h3>
+
+            <div class="p-6 rounded-xl bg-dark-800 border border-dark-700">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-base font-bold text-white">B.Tech in Information Technology</h4>
+                <span class="text-xs font-mono text-emerald-400 font-bold">CGPA: 8.67</span>
+              </div>
+              <p class="text-sm text-brand-400 mb-2">Mahendra Engineering College</p>
+              <p class="text-slate-400 text-xs">
+                Comprehensive study in software engineering, data structures, database design, and intelligent systems.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-xl bg-dark-800 border border-dark-700">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-base font-bold text-white">Higher Secondary Certificate (HSC)</h4>
+                <span class="text-xs font-mono text-slate-400">75.3%</span>
+              </div>
+              <p class="text-sm text-slate-300">Govt. Boys Higher Secondary School, Thandrampet</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. DIRECT CONTACT / FOOTER ================= -->
+    <section id="contact" class="py-24 px-6">
+      <div class="max-w-4xl mx-auto text-center">
+        <p class="text-xs font-mono uppercase tracking-widest text-brand-400 mb-2">Inquiries</p>
+        <h2 class="text-3xl sm:text-5xl font-bold text-white tracking-tight mb-6">Let's Connect &amp; Build</h2>
+        <p class="text-slate-400 text-base max-w-xl mx-auto mb-10">
+          Reach out directly to discuss backend software architecture, full-stack projects, or technical opportunities.
+        </p>
+
+        <!-- Contact & Profile Links -->
+        <div class="flex flex-wrap items-center justify-center gap-4 mb-16">
+          <!-- Email (Gmail Red Accent) -->
+          <a href="mailto:velan777g@gmail.com" class="px-6 py-3.5 rounded-lg text-sm font-semibold bg-rose-500/10 border border-rose-500/30 hover:bg-rose-500/20 text-rose-300 transition-all flex items-center gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-rose-400"></i>
+            velan777g@gmail.com
+          </a>
+
+          <!-- Phone (Emerald Green) -->
+          <a href="tel:9786053701" class="px-6 py-3.5 rounded-lg text-sm font-semibold bg-emerald-500/10 border border-emerald-500/30 hover:bg-emerald-500/20 text-emerald-400 transition-all flex items-center gap-2">
+            <i data-lucide="phone" class="w-4 h-4 text-emerald-400"></i>
+            +91 9786053701
+          </a>
+
+          <!-- LinkedIn (LinkedIn Blue) -->
+          <a href="https://www.linkedin.com/in/velmurugan-g-4aaa9b242?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-lg text-sm font-semibold bg-[#0A66C2]/15 border border-[#0A66C2]/40 hover:bg-[#0A66C2]/25 text-[#70B5F9] transition-all flex items-center gap-2.5">
+            <svg class="w-4 h-4 fill-current text-[#0A66C2]" viewBox="0 0 24 24">
+              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+            </svg>
+            LinkedIn
+          </a>
+
+          <!-- GitHub (Purple Accent) -->
+          <a href="https://github.com/VELMURUGANGVELAN" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-lg text-sm font-semibold bg-purple-500/10 border border-purple-500/30 hover:bg-purple-500/20 text-purple-300 transition-all flex items-center gap-2.5">
+            <svg class="w-4 h-4 fill-current text-purple-400" viewBox="0 0 24 24">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+            GitHub
+          </a>
+
+          <!-- Download Resume (Amber Accent) -->
+          <a href="docs/Velmurugan_G_resume_IT_2026.pdf" download="Velmurugan_G_Resume.pdf" class="px-6 py-3.5 rounded-lg text-sm font-semibold border border-amber-500/40 bg-amber-500/10 hover:bg-amber-500/20 text-amber-400 transition-all flex items-center gap-2">
+            <i data-lucide="download" class="w-4 h-4"></i>
+            Download Resume
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-8 px-6 border-t border-dark-700/40 text-center text-xs font-mono text-slate-500">
+    <p>&copy; 2026 Velmurugan G. Tiruvannamalai, India.</p>
+  </footer>
+
+  <!-- Lucide Icon Renderer -->
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
